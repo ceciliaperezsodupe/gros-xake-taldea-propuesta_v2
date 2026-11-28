@@ -7,7 +7,7 @@ Es la segunda versión de la [propuesta original](https://github.com/enriquerodr
 ## Qué cambia respecto a la v1
 
 - Fondo claro y paleta más limpia, sin la intro 3D.
-- Portada con un pase de fotos de La Concha con zoom lento, y una galería de fotos en el bloque «La Concha, nuestro tablero».
+- Portada con un pase de fotos de La Concha con zoom lento, y una galería de fotos de la Zurriola y el Mini Estadio de Anoeta en el bloque «De Gros a Anoeta».
 - En el resto de hojas, una foto de Donosti en segundo plano, detrás de la cabecera y con un movimiento suave, para que lo importante sea la información.
 - Si el dispositivo tiene activado «reducir movimiento», las fotos se quedan quietas.
 
@@ -57,6 +57,7 @@ js/app.js       navegación, idiomas, calendario, formularios y juego
 js/scene.js     escena 3D de la v1 (se mantiene para que el repositorio sea idéntico al artifact; esta versión no la carga)
 img/logo.png    logo del club
 img/donosti/    fotografías de Donosti
+img/gros-anoeta/ fotografías de la Zurriola y el Mini Estadio de Anoeta (Wikimedia Commons)
 ```
 
 La página no se indexa en buscadores (`noindex`) para no confundirse con la web oficial.
